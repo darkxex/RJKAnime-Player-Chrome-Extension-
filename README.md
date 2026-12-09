@@ -85,6 +85,12 @@ La extensión no envía datos a ningún servidor propio: todo se procesa en tu n
 - Si un iframe externo rechaza la petición, por ejemplo por validar cookies `SameSite` u otros headers, el popup mostrará «no encontrada» con el error.
 - Los enlaces extraídos pueden caducar o depender de tu sesión.
 
+## Licencia
+
+Distribuido bajo la licencia [GNU GPL v3](LICENSE). Puedes usar, estudiar, modificar y compartir el código, siempre que las obras derivadas se distribuyan también bajo GPL v3 y con su código fuente.
+
+Copyright © AngelXex
+
 ## Aviso
 
 Proyecto no oficial, sin relación con jkanime.net. Úsalo respetando los derechos de autor y las leyes de tu país.
